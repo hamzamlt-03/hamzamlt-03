@@ -64,6 +64,7 @@ My clinical training in molecular diagnostics and hematology keeps my computatio
 | **RNA Editing Review** | Narrative review of guide RNA engineering, chemical modification, and immune sensing in programmable ADAR-mediated RNA editing | RNA biology, ADAR |
 | **[Psychosocial Challenges in Transfusion-Dependent β-Thalassemia](https://github.com/hamzamlt-03/tdt-thalassemia-analysis)** | Cross-sectional study of quality of life, psychosocial burden, and caregiver burden in affected children | R, SPSS |
 | **Sub-Acute Inhalational Toxicology** | Experimental study of household pyrethroid insecticide exposure, with biochemical and histopathological analysis | Biochemistry, histopathology |
+- **[Applied Bioinformatics & Structural Analysis Internship](https://github.com/hamzamlt-03/Applied-Bioinformatics-Structural-Analysis-Internship)**: Ongoing portfolio documenting biological data retrieval (NCBI Nucleotide, NCBI Protein, RCSB PDB, and UniProtKB/Swiss-Prot), sequence analysis, and structural bioinformatics workflows.
 
 ---
 
